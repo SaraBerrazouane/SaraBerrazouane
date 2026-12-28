@@ -1,4 +1,3 @@
-
 # Hi, I'm Sara Berrazouane
 
 **Computer Science Engineer | Intelligent Systems & Data Science**
@@ -17,11 +16,10 @@ Projects involving large language models, RAG pipelines, AI agents, multi-agent 
 
 | Project | Description |
 |---|---|
-| [ResearchMate](https://github.com/SaraBerrazouane/ResearchMate-Scientific-RAG) | Scientific research assistant using retrieval, reranking, and citation-grounded answers over PDF documents. |
-| [SaraGPT](https://github.com/SaraBerrazouane/agentic-chatbot-langgraph) | Conversational AI assistant built with LangGraph, featuring tool calling, document retrieval, web search, and chat history. |
-| [LangChain Multi-Agent Research System](https://github.com/SaraBerrazouane/langchain-multi-agent-research-system) | Multi-agent research pipeline combining web search, information extraction, report generation, and review. |
-| [LangGraph Multi-Agent Travel Planner](https://github.com/SaraBerrazouane/langgraph-multi-agent-travel-planner) | Travel-planning application using LangGraph to orchestrate specialized agents for flights, hotels, and itineraries. |
-| [AI Research Agent](https://github.com/SaraBerrazouane/ai-research-agent) | LLM-powered research assistant with web search, tool selection, and weather information. |
+| [ResearchMate](https://github.com/SaraBerrazouane/research-mate) | Scientific research assistant using hybrid retrieval, reranking, and grounded answers with citations. |
+| [SaraGPT](https://github.com/SaraBerrazouane/agentic-chatbot-langgraph) | Conversational AI assistant built with LangGraph, tool calling, document retrieval, and memory. |
+| [Multi-Agent Research System](https://github.com/SaraBerrazouane/multi-agent-research-system) | Multi-step research pipeline combining web research, information extraction, report writing, and review. |
+| [LangGraph Trip Planner](https://github.com/SaraBerrazouane/langgraph-trip-planner) | Travel-planning workflow orchestrating specialized agents for flights, hotels, and itineraries. |
 
 ## 02. Deep Learning & Computer Vision
 
@@ -29,9 +27,9 @@ Projects exploring neural networks, image classification, image translation, and
 
 | Project | Description |
 |---|---|
-| [Bird Classification](https://github.com/SaraBerrazouane/bird-classification-project) | Bird species classification using transfer learning and MobileNetV2, with additional bird information and sound matching. |
-| [CycleGAN – Facial Expression Transformation](https://github.com/SaraBerrazouane/cyclegan-fer2013-happy-sad) | Unpaired image-to-image translation using CycleGAN to explore happy and sad facial expressions. |
-| [U-Net Watermark Removal](https://github.com/SaraBerrazouane/unet-watermark-removal) | Image restoration using a U-Net-based deep learning approach for watermark removal. |
+| [Bird Classification](https://github.com/SaraBerrazouane/bird-classification-project) | Deep learning project for bird species image classification. |
+| [CycleGAN – Facial Expression Transformation](https://github.com/SaraBerrazouane/cyclegan-fer2013-happy-sad) | Image-to-image translation using CycleGAN to explore happy and sad facial expressions. |
+| [U-Net Watermark Removal](https://github.com/SaraBerrazouane/unet-watermark-removal) | Image restoration using a U-Net-based deep learning approach. |
 
 ## 03. Data Analysis & Business Intelligence
 
@@ -39,10 +37,10 @@ Projects involving data collection, preprocessing, exploratory analysis, automat
 
 | Project | Description |
 |---|---|
-| [Customer Data Cleaning & Management](https://github.com/SaraBerrazouane/Customer-Data-Cleaning-and-Management-Using-Python-and-Pandas) | Data cleaning, preprocessing, and management using Python and Pandas. |
+| [Customer Data Cleaning & Management](https://github.com/SaraBerrazouane/Customer-Data-Cleaning-and-Management-Using-Python-and-Pandas) | Data cleaning and management using Python and Pandas. |
 | [Wikipedia Web Scraper](https://github.com/SaraBerrazouane/Wikipedia-Web-Scraper-With-Python) | Web scraping and data collection using Python. |
 | [Amazon Price Tracker](https://github.com/SaraBerrazouane/Automated-Amazon-Price-Tracker-Using-Python) | Automated product price tracking using Python. |
-| [Power BI Data Visualization](https://github.com/SaraBerrazouane/PowerBI-Data-Visualisation-Projects) | Business intelligence dashboards and data visualization projects using Power BI. |
+| [Power BI Data Visualization](https://github.com/SaraBerrazouane/PowerBI-Data-Visualisation-Projects) | Business intelligence and data visualization projects using Power BI. |
 
 ---
 
@@ -52,7 +50,7 @@ Projects involving data collection, preprocessing, exploratory analysis, automat
 - **Machine Learning & Deep Learning:** PyTorch, TensorFlow, Scikit-learn
 - **Data & Computer Vision:** Pandas, NumPy, OpenCV
 - **LLM Applications:** RAG, embeddings, vector search, LangChain, LangGraph
-- **Tools & Frameworks:** Git, GitHub, FastAPI, ChromaDB
+- **Tools:** Git, GitHub, FastAPI, ChromaDB
 
 ---
 
