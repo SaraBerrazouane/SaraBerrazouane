@@ -31,7 +31,6 @@ Projects exploring neural networks, image classification, image translation, and
 | [Bird Classification](https://github.com/SaraBerrazouane/bird-classification-project) | Deep learning project for bird species image classification. |
 | [CycleGAN – Facial Expression Transformation](https://github.com/SaraBerrazouane/cyclegan-fer2013-happy-sad) | Image-to-image translation using CycleGAN to explore happy and sad facial expressions. |
 | [U-Net Watermark Removal](https://github.com/SaraBerrazouane/unet-watermark-removal) | Image restoration using a U-Net-based deep learning approach. |
-| [NLP Labs Collection](https://github.com/SaraBerrazouane/nlp-labs-collection) | Collection of practical exercises and experiments in natural language processing. |
 
 ## 03. Data Analysis & Business Intelligence
 
