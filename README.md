@@ -2,7 +2,7 @@
 
 **Computer Science Engineer | Intelligent Systems & Data Science**
 
-I am a Computer Science Engineer graduated from the Higher National School of Computer Science (ESI), specializing in Intelligent Systems and Data Science.
+I am a Computer Science Engineer graduated from the Higher National School of Computer Science (ESI Algiers), specializing in Intelligent Systems and Data Science.
 
 My interests include machine learning, deep learning, computer vision, large language models, retrieval-augmented generation (RAG), and agentic AI. I enjoy exploring AI methods and building practical applications that combine data, models, and software engineering.
 
