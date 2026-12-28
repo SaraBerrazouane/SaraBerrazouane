@@ -16,7 +16,7 @@ Projects involving large language models, RAG pipelines, AI agents, multi-agent 
 
 | Project | Description |
 |---|---|
-| [ResearchMate](https://github.com/SaraBerrazouane/research-mate) | Scientific research assistant using hybrid retrieval, reranking, and grounded answers with citations. |
+| [ResearchMate](https://github.com/SaraBerrazouane/research-mate) | Scientific research RAG assistant using hybrid retrieval, reranking, and grounded answers with citations. |
 | [SaraGPT](https://github.com/SaraBerrazouane/agentic-chatbot-langgraph) | Conversational AI assistant built with LangGraph, tool calling, document retrieval, and memory. |
 | [Multi-Agent Research System](https://github.com/SaraBerrazouane/multi-agent-research-system) | Multi-step research pipeline combining web research, information extraction, report writing, and review. |
 | [LangGraph Trip Planner](https://github.com/SaraBerrazouane/langgraph-trip-planner) | Travel-planning workflow orchestrating specialized agents for flights, hotels, and itineraries. |
