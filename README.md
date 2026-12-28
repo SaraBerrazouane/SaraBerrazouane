@@ -20,7 +20,6 @@ Projects involving large language models, RAG pipelines, AI agents, multi-agent 
 | [SaraGPT](https://github.com/SaraBerrazouane/agentic-chatbot-langgraph) | Conversational AI assistant built with LangGraph, tool calling, document retrieval, and memory. |
 | [Multi-Agent Research System](https://github.com/SaraBerrazouane/multi-agent-research-system) | Multi-step research pipeline combining web research, information extraction, report writing, and review. |
 | [LangGraph Trip Planner](https://github.com/SaraBerrazouane/langgraph-trip-planner) | Travel-planning workflow orchestrating specialized agents for flights, hotels, and itineraries. |
-| [AI Research Agent](https://github.com/SaraBerrazouane/ai-research-agent) | Research assistant using an LLM-powered tool-selection workflow and external information sources. |
 
 ## 02. Deep Learning & Computer Vision
 
